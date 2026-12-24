@@ -4,3 +4,7 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    ignore:
+      # androidx.core >= 1.19 exige compileSdk 37 y minSdk 23; el proyecto mantiene minSdk 17
+      - dependency-name: "androidx.core:core"
+        versions: [">= 1.19.0"]
