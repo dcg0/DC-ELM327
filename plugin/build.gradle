@@ -2,7 +2,7 @@ apply plugin: 'com.android.library'
 
 android {
     namespace = "com.fr3ts0n.androbd.plugin"
-    compileSdk 37
+    compileSdk 36
 
     buildFeatures {
         resValues = true
@@ -10,7 +10,7 @@ android {
     }
 
     defaultConfig {
-        minSdkVersion 23
+        minSdkVersion 17
         targetSdkVersion 36
         versionCode = 10202
         versionName = 'V1.2.2'
@@ -28,5 +28,5 @@ android {
     }
 }
 dependencies {
-    implementation 'androidx.core:core:1.19.1'
+    implementation 'androidx.core:core:1.12.0'
 }
