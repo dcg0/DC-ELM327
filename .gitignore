@@ -27,3 +27,32 @@ gradle-*-bin.zip
 # OS files
 .DS_Store
 Thumbs.db
+
+# Portable patterns from dcg0/DC-LAB universal base
+**/node_modules/
+.pnpm-store/
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.swp
+*.swo
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+pids/
+*.pid
+*.seed
+*.pid.lock
+coverage/
+*.lcov
+*.tsbuildinfo
+.npm/

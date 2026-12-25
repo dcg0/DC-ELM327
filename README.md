@@ -1,7 +1,7 @@
 
 <p align="center">
   <a href="https://github.com/dcg0/DC-ELM327/actions/workflows/security.yml"><img src="https://github.com/dcg0/DC-ELM327/actions/workflows/security.yml/badge.svg" alt="Security checks"></a>
-  <a href="https://github.com/dcg0/DC-ELM327/security"><img src="https://img.shields.io/badge/security-policy%20missing-red?logo=github" alt="Security policy missing"></a>
+  <a href="SECURITY.md"><img src="https://img.shields.io/badge/security%20policy-present-brightgreen?logo=github" alt="Security policy"></a>
 </p>
 
 <div align="center">
@@ -87,3 +87,7 @@
 ```bash
 chmod +x gradlew
 ./gradlew clean test assembleDebug
+```
+
+### Nota de mantenimiento
+El `.gitignore` conserva las reglas específicas de Android/Gradle de este proyecto y añade únicamente patrones portables tomados de la base universal verificable de `dcg0/DC-LAB`.
